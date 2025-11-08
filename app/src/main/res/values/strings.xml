@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Kviz Aplikacija</string>
+
+    <string name="true_button">TOČNO</string>
+    <string name="false_button">NETOČNO</string>
+    <string name="next_button">SLJEDEĆE</string>
+
+    <string name="correct_toast">Točan odgovor!</string>
+    <string name="incorrect_toast">Netočan odgovor!</string>
+
+    <string name="question1">Zemlja je treći planet od Sunca.</string>
+    <string name="question2">Sahara se nalazi u Južnoj Americi.</string>
+    <string name="question3">Voda vrije na 100°C.</string>
+    <string name="question4">2 + 2 = 5</string>
+    <string name="question5">Android koristi programski jezik Kotlin.</string>
+</resources>
